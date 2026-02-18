@@ -1,0 +1,74 @@
+# ========================================
+# 鸣潮每日任务Agent - 全局配置
+# ========================================
+
+# --- 游戏窗口 ---
+game:
+  window_title: "鸣潮  "
+  resolution:
+    width: 1706
+    height: 1066
+  capture_fps: 30
+  window_mode: "borderless"
+
+# --- 导航模式（战斗前/战斗后） ---
+navigation:
+  pre_battle_mode: "vlm"       # 仅 vlm
+  post_battle_mode: "vlm"      # 仅 vlm
+
+# --- 战斗（仅fixed模式） ---
+combat:
+  combo_id: "default"
+
+# --- VLM 配置（用于战前/战后UI导航） ---
+vlm:
+  api_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  api_key: ""                  # 或环境变量 VLM_API_KEY
+  model: "qwen3.5-plus-2026-02-15"
+  timeout: 30                  # 单次请求超时（秒）
+  max_actions_per_turn: 5      # 每次最多返回几个操作
+  prompts_file: "config/vlm_prompts.yaml"
+  
+  # Set-of-Mark (SoM) 配置 - 提高坐标定位准确性
+  use_som: true                # 是否启用SoM模式（推荐）
+  som:
+    threshold: 0.60            # 模板匹配阈值（0-1）
+    multi_scale: true          # 多尺度匹配
+    mark_style: "box"          # 标注样式: box | circle | text_only
+    font_scale: 1.2            # 字体大小
+    mark_color: [0, 0, 255]    # BGR颜色，默认红色
+
+# --- 视觉识别 ---
+vision:
+  template:
+    confidence_threshold: 0.85
+    template_dir: "assets/pre_battle"
+  ocr:
+    lang: "ch"
+    use_gpu: true
+
+# --- 操控 ---
+controller:
+  action_delay:
+    min_ms: 50
+    max_ms: 150
+  click_delay:
+    min_ms: 30
+    max_ms: 80
+  humanize: true
+
+# --- 任务 ---
+task:
+  max_retries: 3
+  error_timeout: 30
+  loop_count: 1
+  require_start_hotkey: false
+  start_hotkey: "alt+q"
+
+# --- 日志 ---
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  max_log_files: 30
+  console_output: true
+  screenshot_on_error: true

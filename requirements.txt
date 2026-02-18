@@ -1,0 +1,22 @@
+# 鸣潮每日任务Agent - 依赖清单
+
+# --- 核心 (必装) ---
+dxcam>=0.0.5           # 屏幕截取 (Windows DXGI)
+opencv-python>=4.8.0       # 模板匹配 / 图像处理
+numpy>=1.24.0
+Pillow>=10.0.0
+pydirectinput>=1.0.4       # DirectInput 键鼠模拟
+PyYAML>=6.0                # 配置管理
+loguru>=0.7.0              # 日志
+mss>=9.0.0                 # 屏幕截取 (跨平台备选)
+
+# --- GUI ---
+PyQt6>=6.5.0
+
+# --- VLM 导航 (使用vlm模式时需要) ---
+requests>=2.31.0           # VLM API 调用
+
+# --- 扩展 (可选) ---
+ultralytics>=8.0.0       # YOLO 目标检测
+paddleocr>=2.7.0         # OCR 文字识别
+paddlepaddle>=2.5.0      # PaddleOCR 依赖

@@ -1,0 +1,113 @@
+# ========================================
+# 鸣潮 - 连招配置（精细延迟版）
+# ========================================
+#
+# 每步参数:
+#   key:        按键名称 (lmb/rmb/e/r/q/tab/space/shift/w/a/s/d/1-9/esc/f/m)
+#   hold:       按住时间（毫秒），0=点按
+#   wait_after: 操作完成后等待时间（毫秒）—— 包含动画/CD等
+#   desc:       动作说明（可选）
+#
+# 设计思路:
+#   wait_after 是关键! 例如释放大招后需要等5000ms让动画播完，
+#   否则后续按键会被吞掉。根据你的角色实际动画时间调整。
+
+combos:
+  # --- 默认通用连招 ---
+  default:
+    name: "通用连招"
+    description: "适用于大部分角色，普攻4连+技能+大招+切人"
+    loop: true
+    sequence:
+      - {key: "e",   hold: 0,    wait_after: 600,  desc: "释放技能，等1.2s技能动画"}
+      - {key: "q", hold: 0,    wait_after: 600,   desc: "q"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻1"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻2"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻3"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻4"}
+      - {key: "r",   hold: 0,    wait_after: 600,  desc: "释放大招! 等5s动画播完"}
+      - {key: "2", hold: 0,    wait_after: 100,   desc: "切下一个角色"}
+      - {key: "e",   hold: 0,    wait_after: 600,  desc: "释放技能，等1.2s技能动画"}
+      - {key: "q", hold: 0,    wait_after: 600,   desc: "q"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻1"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻2"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻3"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻4（收招稍慢）"}
+      - {key: "r",   hold: 0,    wait_after: 600,  desc: "释放大招! 等5s动画播完"}
+      - {key: "3", hold: 0,    wait_after: 100,   desc: "切下一个角色"}
+      - {key: "e",   hold: 0,    wait_after: 600,  desc: "释放技能，等1.2s技能动画"}
+      - {key: "q", hold: 0,    wait_after: 600,   desc: "q"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻1"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻2"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻3"}
+      - {key: "lmb", hold: 0,    wait_after: 100,   desc: "普攻4（收招稍慢）"}
+      - {key: "r",   hold: 0,    wait_after: 600,  desc: "释放大招! 等5s动画播完"}
+      - {key: "1", hold: 0,    wait_after: 100,   desc: "切下一个角色"}
+
+  # --- 速切连招：快速轮换三个角色的技能+大招 ---
+  quick_swap:
+    name: "速切三连"
+    description: "三角色轮流EQR速切，适合全队大招充能满的情况"
+    loop: true
+    sequence:
+      # 角色1
+      - {key: "e",   hold: 0,    wait_after: 1000,  desc: "角色1-技能"}
+      - {key: "r",   hold: 0,    wait_after: 4000,  desc: "角色1-大招(等4s动画)"}
+      - {key: "tab", hold: 0,    wait_after: 500,   desc: "切到角色2"}
+      # 角色2
+      - {key: "e",   hold: 0,    wait_after: 1000,  desc: "角色2-技能"}
+      - {key: "r",   hold: 0,    wait_after: 4000,  desc: "角色2-大招(等4s动画)"}
+      - {key: "tab", hold: 0,    wait_after: 500,   desc: "切到角色3"}
+      # 角色3
+      - {key: "e",   hold: 0,    wait_after: 1000,  desc: "角色3-技能"}
+      - {key: "r",   hold: 0,    wait_after: 4000,  desc: "角色3-大招(等4s动画)"}
+      - {key: "tab", hold: 0,    wait_after: 500,   desc: "切回角色1"}
+
+  # --- 重攻击连招 ---
+  heavy_attack:
+    name: "重攻击循环"
+    description: "长按重攻为主，适合有长按强化机制的角色"
+    loop: true
+    sequence:
+      - {key: "e",   hold: 0,    wait_after: 1200,  desc: "技能"}
+      - {key: "lmb", hold: 1000, wait_after: 500,   desc: "长按1s重攻击"}
+      - {key: "lmb", hold: 0,    wait_after: 300,   desc: "普攻"}
+      - {key: "lmb", hold: 0,    wait_after: 300,   desc: "普攻"}
+      - {key: "lmb", hold: 1000, wait_after: 500,   desc: "长按1s重攻击"}
+      - {key: "r",   hold: 0,    wait_after: 5000,  desc: "大招(等5s动画)"}
+      - {key: "tab", hold: 0,    wait_after: 600,   desc: "切人"}
+
+  # --- 纯平A挂机 ---
+  auto_attack:
+    name: "纯普攻挂机"
+    description: "只普攻，最简单无脑，适合练度碾压的场景"
+    loop: true
+    sequence:
+      - {key: "lmb", hold: 0,    wait_after: 250,   desc: "普攻"}
+      - {key: "lmb", hold: 0,    wait_after: 250,   desc: "普攻"}
+      - {key: "lmb", hold: 0,    wait_after: 250,   desc: "普攻"}
+      - {key: "lmb", hold: 0,    wait_after: 250,   desc: "普攻"}
+      - {key: "lmb", hold: 0,    wait_after: 250,   desc: "普攻"}
+      - {key: "tab", hold: 0,    wait_after: 500,   desc: "切人保持输出"}
+
+# --- DirectInput 扫描码映射 ---
+key_mapping:
+  lmb: "mouse_left"
+  rmb: "mouse_right"
+  e: 0x12
+  r: 0x13
+  q: 0x10
+  tab: 0x0F
+  space: 0x39
+  shift: 0x2A
+  w: 0x11
+  a: 0x1E
+  s: 0x1F
+  d: 0x20
+  "1": 0x02
+  "2": 0x03
+  "3": 0x04
+  "4": 0x05
+  f: 0x21
+  m: 0x32
+  esc: 0x01

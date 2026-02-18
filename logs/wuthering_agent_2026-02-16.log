@@ -1,0 +1,1117 @@
+2026-02-16 21:44:45.784 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 21:44:45.787 | INFO     | __main__:main:23 | ==================================================
+2026-02-16 21:44:45.791 | INFO     | __main__:main:24 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 21:44:45.793 | INFO     | __main__:main:25 | ==================================================
+2026-02-16 21:44:46.469 | INFO     | __main__:run_gui:118 | GUI模式
+2026-02-16 21:44:54.900 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 21:45:27.071 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 21:45:27.074 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 21:45:28.068 | ERROR    | src.core.task_scheduler:_init_vision:114 | 视觉管道初始化失败: unhashable type: 'dict'
+2026-02-16 21:45:28.437 | ERROR    | src.core.task_scheduler:_init_controller:134 | 游戏控制器初始化失败: unhashable type: 'dict'
+2026-02-16 21:45:28.440 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 21:49:06.927 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 21:49:06.929 | INFO     | __main__:main:23 | ==================================================
+2026-02-16 21:49:06.929 | INFO     | __main__:main:24 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 21:49:06.930 | INFO     | __main__:main:25 | ==================================================
+2026-02-16 21:49:07.158 | INFO     | __main__:run_gui:118 | GUI模式
+2026-02-16 21:49:09.399 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 21:49:39.455 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 21:49:39.460 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 21:49:41.095 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 21:49:41.229 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 21:49:41.235 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 21:49:41.347 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 21:49:41.347 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 21:49:41.352 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 21:49:41.352 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 21:49:41.354 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 21:49:41.358 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 21:49:41.409 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 21:49:41.436 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 21:49:41.448 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 21:49:41.461 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 21:49:41.466 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 21:49:41.472 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 21:49:41.477 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 21:49:41.483 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 21:49:41.506 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 21:49:41.515 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 21:53:52.479 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 21:53:52.482 | INFO     | __main__:main:23 | ==================================================
+2026-02-16 21:53:52.482 | INFO     | __main__:main:24 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 21:53:52.483 | INFO     | __main__:main:25 | ==================================================
+2026-02-16 21:53:52.676 | INFO     | __main__:run_gui:118 | GUI模式
+2026-02-16 21:53:54.508 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 21:54:25.757 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 21:54:25.759 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 21:54:27.168 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 21:54:27.310 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 21:54:27.312 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 21:54:27.343 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 21:54:27.346 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 21:54:27.355 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 21:54:27.356 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 21:54:27.358 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 21:54:27.363 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 21:54:27.413 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 21:54:27.432 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 21:54:27.438 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 21:54:27.457 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 21:54:27.468 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 21:54:27.475 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 21:54:27.483 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 21:54:27.490 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 21:54:27.506 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 21:54:27.511 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 21:59:40.773 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 21:59:40.784 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 21:59:40.785 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 21:59:40.786 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 21:59:41.199 | INFO     | __main__:run_gui:157 | GUI模式
+2026-02-16 21:59:43.718 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 21:59:51.484 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 21:59:51.488 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 21:59:52.833 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 21:59:52.948 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 21:59:52.949 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 21:59:52.977 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 21:59:52.978 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 21:59:52.983 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 21:59:52.984 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 21:59:52.986 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 21:59:52.988 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 21:59:53.026 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 21:59:53.053 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 21:59:53.057 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 21:59:53.065 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 21:59:53.072 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 21:59:53.076 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 21:59:53.082 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 21:59:53.091 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 21:59:53.104 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 21:59:53.109 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:02:38.429 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:02:38.436 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:02:38.438 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:02:38.438 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:02:38.595 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:02:40.916 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:02:51.553 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:02:51.556 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:02:53.018 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:02:53.148 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:02:53.150 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:02:53.178 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:02:53.180 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:02:53.183 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:02:53.186 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:02:53.188 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:02:53.190 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:02:53.254 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:02:53.284 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:02:53.288 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:02:53.321 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:02:53.324 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:02:53.332 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:02:53.341 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 22:02:53.345 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 22:02:53.353 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:02:53.359 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:04:20.795 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:04:20.799 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:04:20.799 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:04:20.800 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:04:20.967 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:04:23.024 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:04:25.934 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:04:25.936 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:04:27.743 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:04:27.886 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:04:27.888 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:04:27.918 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:04:27.920 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:04:27.928 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:04:27.931 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:04:27.931 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:04:27.932 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:04:27.989 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:04:27.993 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:04:28.000 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:04:28.002 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:04:28.003 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:04:28.003 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:04:28.003 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 22:04:28.004 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 22:04:28.005 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:04:28.011 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:05:17.566 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:05:18.697 | INFO     | src.core.state_machine:transition:164 | 状态: paused -> idle (恢复)
+2026-02-16 22:05:19.079 | INFO     | src.tasks.dungeon_task:on_tick:33 | === 开始第 1/1 轮 ===
+2026-02-16 22:05:19.081 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle
+2026-02-16 22:05:19.085 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 22:05:19.086 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 22:05:19.087 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:05:56.313 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:05:56.411 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 88.4s | 完成: 1/1
+2026-02-16 22:08:12.698 | ERROR    | __main__:_log_unhandled:38 | 未捕获异常(主线程): 
+2026-02-16 22:08:12.719 | ERROR    | __main__:_log_unhandled:39 | Traceback (most recent call last):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\enum.py", line 688, in __call__
+    def __call__(cls, value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None):
+    
+KeyboardInterrupt
+
+2026-02-16 22:08:12.784 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:09:39.101 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:09:39.113 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:09:39.116 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:09:39.117 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:09:39.375 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:09:41.611 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:09:53.349 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:09:53.355 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:09:54.899 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:09:54.989 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:09:54.990 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:09:55.007 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:09:55.007 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:09:55.011 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:09:55.013 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:09:55.014 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:09:55.014 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:09:55.052 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:09:55.062 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:09:55.068 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:09:55.073 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:09:55.082 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:09:55.082 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:09:55.082 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:09:55.084 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:09:55.084 | INFO     | src.tasks.dungeon_task:on_enter:59 | [战斗前] 模式: vlm
+2026-02-16 22:09:55.084 | INFO     | src.tasks.dungeon_task:on_enter:93 | [战斗前] 等待启动热键 F8，请切到游戏窗口后按键开始
+2026-02-16 22:09:55.086 | INFO     | src.tasks.dungeon_task:on_enter:102 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:09:55.088 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:10:35.697 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:11:16.514 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:11:16.842 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 81.8s | 完成: 0/1
+2026-02-16 22:12:34.594 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:14:51.805 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:14:51.808 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:14:51.808 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:14:51.810 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:14:51.962 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:14:53.496 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:15:08.316 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:17:08.127 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:17:08.133 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:17:08.134 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:17:08.135 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:17:08.312 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:17:10.593 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:23:25.898 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:29:30.907 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:29:30.916 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:29:30.917 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:29:30.918 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:29:31.146 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:29:32.734 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:33:22.262 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:33:22.263 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:33:23.643 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:33:23.728 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:33:23.729 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:33:23.747 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:33:23.748 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:33:23.756 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:33:23.757 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:33:23.758 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:33:23.759 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:33:23.803 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:33:23.807 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:33:23.810 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:33:23.820 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:33:23.821 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:33:23.821 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:33:23.822 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:33:23.827 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:33:23.830 | INFO     | src.tasks.dungeon_task:on_enter:64 | [战斗前] 模式: vlm
+2026-02-16 22:33:23.835 | INFO     | src.tasks.dungeon_task:_register_hotkey:291 | [战斗前] 热键已注册: ALT+Q
+2026-02-16 22:33:23.839 | INFO     | src.tasks.dungeon_task:on_enter:108 | [战斗前] 等待启动热键 ALT+Q，请切到游戏窗口后按键开始
+2026-02-16 22:33:23.850 | INFO     | src.tasks.dungeon_task:on_enter:117 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:33:23.855 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:34:10.443 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:34:12.759 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:34:13.039 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 49.2s | 完成: 0/1
+2026-02-16 22:34:20.211 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:34:20.230 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:34:20.336 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:34:20.373 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:34:20.375 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:34:20.382 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:34:20.385 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:34:20.405 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:34:20.407 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:34:20.408 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:34:20.410 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:34:20.483 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:34:20.510 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:34:20.522 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:34:20.530 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:34:20.550 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:34:20.565 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:34:20.579 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:34:20.586 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:34:20.592 | INFO     | src.tasks.dungeon_task:on_enter:64 | [战斗前] 模式: vlm
+2026-02-16 22:34:20.594 | INFO     | src.tasks.dungeon_task:_register_hotkey:291 | [战斗前] 热键已注册: ALT+Q
+2026-02-16 22:34:20.595 | INFO     | src.tasks.dungeon_task:on_enter:108 | [战斗前] 等待启动热键 ALT+Q，请切到游戏窗口后按键开始
+2026-02-16 22:34:20.600 | INFO     | src.tasks.dungeon_task:on_enter:117 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:34:20.609 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:34:35.566 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:34:51.119 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:34:51.615 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 31.0s | 完成: 0/1
+2026-02-16 22:38:11.045 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:38:59.483 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:38:59.493 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:38:59.494 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:38:59.495 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:38:59.714 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:39:01.059 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:39:07.266 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:39:07.270 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:39:08.779 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:39:08.871 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:39:08.873 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:39:08.938 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:39:08.938 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:39:08.942 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:39:08.942 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:39:08.943 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:39:08.943 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:39:08.991 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:39:08.994 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:39:08.995 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:39:08.996 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:39:08.997 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:39:08.997 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:39:08.997 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:39:08.998 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:39:09.005 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 22:39:09.015 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:39:09.019 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:39:15.821 | WARNING  | src.action.vlm_navigator:_parse_response:297 | [VLM] 无法解析响应: {
+  "scene_description": "角色站在一个充满紫色植被的区域，前方有一个发光的圆形传送门，可能是副本入口。",
+  "is_target_reached": false,
+  "actions": [
+    {"type": "click", "x": 1304, 412, "reason": "点击地图标记按钮以打开地图界面"}
+  ]
+}
+2026-02-16 22:39:15.836 | WARNING  | src.tasks.dungeon_task:_tick_vlm:190 | [战斗前] VLM错误: 解析失败
+2026-02-16 22:39:19.378 | WARNING  | src.action.vlm_navigator:_parse_response:297 | [VLM] 无法解析响应: {
+  "scene_description": "角色站在一个紫色植被环绕的区域，前方有一个发光的圆形传送门，可能是副本入口。",
+  "is_target_reached": false,
+  "actions": [
+    {"type": "click", "x": 1308, 495, "reason": "点击地图图标以打开地图界面"}
+  ]
+}
+2026-02-16 22:39:19.382 | WARNING  | src.tasks.dungeon_task:_tick_vlm:190 | [战斗前] VLM错误: 解析失败
+2026-02-16 22:39:23.269 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 角色站在一个紫色植被环绕的区域，前方有一个发光的圆形传送门，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:39:24.236 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 1/9
+2026-02-16 22:39:28.318 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 角色站在一个紫色植被环绕的洞穴入口前，前方有一个发光的圆形传送门，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:39:29.222 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 2/9
+2026-02-16 22:39:32.826 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 角色站在一个紫色植被环绕的区域，前方有一个发光的传送门，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:39:33.769 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 3/9
+2026-02-16 22:39:37.501 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 角色站在一个紫色植被环绕的区域，前方有一个发光的圆形传送门，显示距离为11米和19米。 | 目标达成: False | 操作数: 1
+2026-02-16 22:39:38.502 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 4/9
+2026-02-16 22:39:43.002 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 当前界面为任务配置页面，显示了战斗前后的导航模式、连招方案和任务参数等设置，右上角的实时画面中可见游戏内场景。 | 目标达成: False | 操作数: 2
+2026-02-16 22:39:45.094 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 5/9
+2026-02-16 22:39:45.196 | INFO     | src.tasks.dungeon_task:_tick_vlm:176 | [战斗前] 目标步骤6前进中: 按W
+2026-02-16 22:39:51.452 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 角色站在一个紫色植被环绕的区域，前方有一个发光的圆形传送门，疑似副本入口。 | 目标达成: False | 操作数: 2
+2026-02-16 22:39:54.407 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 6/9
+2026-02-16 22:39:55.245 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:39:59.235 | INFO     | src.action.vlm_navigator:tick:147 | [VLM导航] 场景: 当前界面为任务配置面板，显示了战斗前后的导航模式、连招方案和任务参数等设置，右上角实时画面中可见游戏内场景。 | 目标达成: False | 操作数: 2
+2026-02-16 22:40:02.235 | INFO     | src.tasks.dungeon_task:_tick_vlm:200 | [战斗前] 参考小图推进: 7/9
+2026-02-16 22:40:04.729 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:40:04.839 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 55.8s | 完成: 0/1
+2026-02-16 22:41:09.551 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:44:25.822 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:44:25.827 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:44:25.828 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:44:25.828 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:44:26.073 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:44:27.457 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:44:32.463 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:44:32.468 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:44:33.782 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:44:33.881 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:44:33.883 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:44:33.945 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:44:33.947 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:44:33.951 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:44:33.951 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:44:33.951 | INFO     | src.action.vlm_navigator:__init__:60 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:44:33.952 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:44:33.999 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:44:34.003 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:44:34.013 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:44:34.015 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:44:34.015 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:44:34.020 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:44:34.022 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:44:34.025 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:44:34.028 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 22:44:34.038 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:44:34.040 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:44:39.176 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 角色站在一片紫色植被环绕的区域，前方有发光的传送门状结构，界面右下角显示两个导航标记。 | 目标达成: False | 操作数: 1
+2026-02-16 22:44:40.110 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:44:47.428 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 角色站在一片紫色植被环绕的区域，前方有发光的传送门状结构，界面右上角显示地图标记。 | 目标达成: False | 操作数: 1
+2026-02-16 22:44:48.435 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:44:55.971 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 角色站在一片紫色植被环绕的区域，前方有发光的圆形结构，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:44:56.930 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:45:03.793 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 角色站在一片紫色植被环绕的区域，前方有一个发光的传送门状结构，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:45:04.791 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:45:11.875 | WARNING  | src.action.vlm_navigator:_parse_response:304 | [VLM] 无法解析响应: {
+  "scene_description": "角色站在一片紫色植被环绕的区域，前方有发光的传送门状结构，右侧有水体和植物，画面中存在多个交互点提示。",
+  "is_target_reached": false,
+  "target_matched": false,
+  "actions": [
+    {"type": "click", "x": 1296, 314, "reason": "点击地图图标以打开地图界面"}
+  ]
+}
+2026-02-16 22:45:11.877 | WARNING  | src.tasks.dungeon_task:_tick_vlm:190 | [战斗前] VLM错误: 解析失败
+2026-02-16 22:45:11.992 | WARNING  | src.action.vlm_navigator:tick:107 | [VLM导航] 截图失败
+2026-02-16 22:45:12.994 | WARNING  | src.tasks.dungeon_task:_tick_vlm:190 | [战斗前] VLM错误: 截图失败
+2026-02-16 22:45:18.050 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 角色站在一片紫色植被环绕的区域，前方有一个发光的传送门，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 22:45:19.018 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:45:25.406 | INFO     | src.action.vlm_navigator:tick:152 | [VLM导航] 场景: 当前界面为任务配置界面，显示了任务参数和运行日志，同时弹出一个确认停止的对话框。 | 目标达成: False | 操作数: 1
+2026-02-16 22:45:27.419 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:45:29.259 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:48:18.015 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:48:18.458 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 224.4s | 完成: 0/1
+2026-02-16 22:53:58.508 | ERROR    | __main__:_log_unhandled:38 | 未捕获异常(主线程): 
+2026-02-16 22:53:58.538 | ERROR    | __main__:_log_unhandled:39 | Traceback (most recent call last):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\enum.py", line 688, in __call__
+    def __call__(cls, value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None):
+    
+KeyboardInterrupt
+
+2026-02-16 22:53:58.671 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 22:54:02.569 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 22:54:02.572 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 22:54:02.572 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 22:54:02.573 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 22:54:02.732 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 22:54:04.307 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 22:54:10.246 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 22:54:10.248 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 22:54:11.747 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 22:54:11.840 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 22:54:11.845 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 22:54:11.912 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 22:54:11.912 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 22:54:11.914 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 22:54:11.914 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 22:54:11.915 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 22:54:11.915 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 22:54:11.953 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 22:54:11.955 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 22:54:11.958 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 22:54:11.968 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 22:54:11.981 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 22:54:11.990 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 22:54:12.001 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 22:54:12.010 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 22:54:12.016 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 22:54:12.024 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 22:54:12.026 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 22:54:17.835 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个带有发光传送门的场景中，前方有一个金色光环的入口，周围是紫色植被和石墙。 | 目标达成: False | 操作数: 1
+2026-02-16 22:54:18.782 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:54:25.623 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个神秘的洞穴入口前，前方有一个发光的传送门，周围环境充满紫色植被和岩石。 | 目标达成: False | 操作数: 1
+2026-02-16 22:54:26.619 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:54:30.583 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 22:54:33.641 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为游戏《鸣潮》的自动化任务配置界面，显示了任务参数、流程截图设置和运行日志，实时画面中角色位于一个神秘洞穴入口前。 | 目标达成: False | 操作数: 1
+2026-02-16 22:54:34.682 | INFO     | src.tasks.dungeon_task:_tick_vlm:204 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 22:55:13.361 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 22:55:13.814 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 61.8s | 完成: 0/1
+2026-02-16 22:56:23.246 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:02:53.910 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:02:53.917 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:02:53.918 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:02:53.918 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:02:54.049 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:02:55.345 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:02:59.942 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:02:59.945 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:03:00.991 | INFO     | src.vision.screen_capture:_init_backend:53 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:03:01.063 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:03:01.063 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:03:01.117 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:03:01.118 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:03:01.122 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:03:01.122 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:03:01.122 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:03:01.122 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:03:01.157 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:03:01.161 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:03:01.162 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:03:01.162 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:03:01.168 | INFO     | src.vision.screen_capture:find_game_window:103 | 游戏窗口已定位: (-32000, -32000, -31763, -31961) [237x39]
+2026-02-16 23:03:01.171 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (-32000, -32000, -31763, -31961)
+2026-02-16 23:03:01.177 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:03:01.183 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:03:01.187 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:03:01.201 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:03:01.208 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:03:01.209 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:01.214 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:01.224 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:01.442 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:01.945 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:02.226 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:02.327 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:02.328 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:02.331 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:02.444 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:02.943 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:03.335 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:03.436 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:03.436 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:03.439 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:03.446 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:03.940 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:04.440 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:04.444 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:04.546 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:04.548 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:04.553 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:04.944 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:05.444 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:05.557 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:05.659 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:05.659 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:05.665 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:05.945 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:06.444 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:06.666 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:06.767 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:06.769 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:06.775 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:06.943 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:07.439 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:07.776 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:07.878 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:07.878 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:07.885 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:07.945 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:08.439 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:08.888 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:08.943 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:08.990 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:08.991 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:08.998 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:09.444 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:09.944 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:10.000 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:10.105 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:10.106 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:10.112 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:10.445 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:10.945 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:11.123 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:11.226 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:11.228 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:11.237 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:11.443 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:11.942 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:12.247 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:12.348 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:12.349 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:12.356 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:12.441 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:12.941 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:13.357 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:13.444 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:13.459 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:13.459 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:13.468 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:13.944 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:14.439 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:14.470 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:14.573 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:14.574 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:14.583 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:14.944 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:15.439 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:15.594 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:15.696 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:03:15.697 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:15.705 | WARNING  | src.action.vlm_navigator:tick:108 | [VLM导航] 截图失败
+2026-02-16 23:03:15.920 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 23:03:15.942 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:16.459 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:16.706 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 截图失败
+2026-02-16 23:03:16.945 | ERROR    | src.vision.screen_capture:_grab_dxcam:173 | dxcam 截屏失败: Invalid Region: Region should be in 2560x1600
+2026-02-16 23:03:17.261 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:03:17.308 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 16.1s | 完成: 0/1
+2026-02-16 23:03:27.968 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:05:25.018 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:05:25.023 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:05:25.024 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:05:25.024 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:05:25.121 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:05:26.327 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:05:32.123 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:05:32.125 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:05:33.229 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:05:33.320 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:05:33.321 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:05:33.335 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:05:33.336 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:05:33.338 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:05:33.338 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:05:33.339 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:05:33.339 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:05:33.372 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:05:33.379 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:05:33.384 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:05:33.393 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:05:33.398 | INFO     | src.vision.screen_capture:find_game_window:106 | 游戏窗口已定位: (0, 0, 1, 1) [237x39]
+2026-02-16 23:05:33.401 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 1, 1)
+2026-02-16 23:05:33.404 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:05:33.411 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:05:33.418 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:05:33.423 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:05:33.424 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:05:33.425 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:34.064 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:34.068 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:35.404 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:35.416 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:35.517 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:35.548 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:35.554 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:36.783 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:36.789 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:36.892 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:36.918 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:36.929 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:37.842 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:37.849 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:37.951 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:37.981 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:37.988 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:38.961 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:38.971 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:39.075 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:39.105 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:39.106 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:40.411 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:40.415 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:40.522 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:40.546 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:40.553 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:41.856 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:41.865 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:05:41.968 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:05:41.997 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:05:42.005 | INFO     | src.action.vlm_navigator:_call_vlm:255 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:05:43.119 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 23:05:43.329 | ERROR    | src.action.vlm_navigator:_call_vlm:289 | [VLM] API调用失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2026-02-16 23:05:43.338 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:16:48.828 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:16:48.856 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:16:48.868 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 675.5s | 完成: 0/1
+2026-02-16 23:16:48.869 | ERROR    | src.gui.main_window:_run_task:434 | 任务执行异常: wrapped C/C++ object of type StatusSignals has been deleted
+2026-02-16 23:16:48.870 | ERROR    | __main__:_log_thread_unhandled:45 | 未捕获异常(线程 Thread-1 (_run_task)): wrapped C/C++ object of type StatusSignals has been deleted
+2026-02-16 23:16:48.878 | ERROR    | __main__:_log_thread_unhandled:46 | Traceback (most recent call last):
+  File "E:\GUI_agent\vlm_agent\src\gui\main_window.py", line 432, in _run_task
+    self._signals.task_finished.emit("任务正常完成")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: wrapped C/C++ object of type StatusSignals has been deleted
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "E:\GUI_agent\vlm_agent\src\gui\main_window.py", line 435, in _run_task
+    self._signals.task_finished.emit(f"异常: {e}")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: wrapped C/C++ object of type StatusSignals has been deleted
+
+2026-02-16 23:16:51.892 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:16:51.897 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:16:51.897 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:16:51.898 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:16:52.006 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:16:53.509 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:16:56.458 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:16:56.460 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:16:57.650 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:16:57.718 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:16:57.718 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:16:57.767 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:16:57.768 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:16:57.773 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:16:57.774 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:16:57.775 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:16:57.776 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:16:57.808 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:16:57.808 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:16:57.810 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:16:57.811 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:16:57.811 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:16:57.869 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:16:57.869 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:16:57.873 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:16:57.873 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:16:57.876 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:16:57.876 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:16:57.877 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:16:57.877 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:16:58.393 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:16:58.397 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:01.939 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为鸣潮每日任务Agent的配置窗口，显示任务参数和运行状态，未见游戏内画面。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:01.939 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:03.747 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 23:17:03.944 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:05.820 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:17:07.047 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 9.2s | 完成: 0/1
+2026-02-16 23:17:13.247 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:17:13.257 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:17:13.362 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:17:13.396 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:17:13.397 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:17:13.405 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:17:13.407 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:17:13.408 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:17:13.409 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:17:13.410 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:17:13.410 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:17:13.497 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:17:13.519 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:17:13.527 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:17:13.569 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:17:13.572 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:17:13.675 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:17:13.675 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:17:13.685 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:17:13.685 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:17:13.686 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:17:13.687 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:17:13.687 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:17:13.687 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:13.839 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:13.848 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:17.717 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个带有发光传送门的场景中，周围有紫色植被和水体，左上角显示地图和任务提示。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:17.717 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:18.720 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:21.822 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:21.952 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:21.962 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:25.609 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个带有发光传送门的场景中，周围有紫色植被和石墙，左上角显示小地图和任务提示。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:25.611 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:26.614 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:29.715 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:29.834 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:29.844 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:33.134 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前画面显示游戏《鸣潮》的自动化任务配置界面，角色站在一个带有发光传送门的场景中，周围有紫色植被和石墙，左上角显示小地图和任务提示。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:33.135 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:35.144 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:38.245 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:38.360 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:38.362 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:41.778 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前画面显示的是《鸣潮》游戏中的自动化任务配置界面，角色位于一个带有发光传送门的场景中，左上角有小地图和任务提示。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:41.779 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:43.786 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:46.889 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:47.023 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:47.036 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:50.209 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个带有发光传送门的洞穴场景中，前方有一个金色光环的入口，可能是副本入口。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:50.209 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:51.214 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:17:54.316 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:17:54.459 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:17:54.472 | INFO     | src.action.vlm_navigator:_call_vlm:259 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:17:58.993 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在一个神秘洞穴入口前，周围有紫色植被和发光的传送门，界面显示可交互的飞讯任务。 | 目标达成: False | 操作数: 1
+2026-02-16 23:17:58.993 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:17:59.541 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 23:17:59.997 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:18:41.194 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:18:41.627 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 87.9s | 完成: 0/1
+2026-02-16 23:21:57.322 | ERROR    | __main__:_log_unhandled:38 | 未捕获异常(主线程): 
+2026-02-16 23:21:57.348 | ERROR    | __main__:_log_unhandled:39 | Traceback (most recent call last):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\enum.py", line 688, in __call__
+    def __call__(cls, value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None):
+    
+KeyboardInterrupt
+
+2026-02-16 23:21:57.382 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:22:52.023 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:22:52.028 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:22:52.029 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:22:52.030 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:22:52.144 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:22:53.479 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:23:00.811 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:23:00.814 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:23:01.847 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:23:01.924 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:23:01.926 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:23:01.977 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:23:01.977 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:23:01.979 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:23:01.979 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:23:01.979 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:23:01.980 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:23:02.018 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:23:02.021 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:23:02.022 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:23:02.022 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:23:02.027 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:23:02.071 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:23:02.072 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:23:02.075 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:23:02.075 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:23:02.076 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:23:02.077 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:23:02.077 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:23:02.077 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:23:02.702 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:23:02.706 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:23:08.484 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色站在户外场景中，周围有紫色植被和建筑结构，左上角显示小地图和任务提示，右上角有角色头像和状态图标。 | 目标达成: False | 操作数: 1
+2026-02-16 23:23:08.485 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:23:09.489 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:23:12.591 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:23:12.708 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:23:12.717 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:23:15.845 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为任务配置窗口，显示了战斗前后的导航模式、连招方案和任务参数等设置，底部有开始任务按钮。 | 目标达成: False | 操作数: 1
+2026-02-16 23:23:15.846 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:23:17.852 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:23:20.954 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:23:21.066 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:23:21.068 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:23:24.078 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为任务配置窗口，显示了战斗前的导航模式、连招方案和任务参数设置，底部有开始任务按钮。 | 目标达成: False | 操作数: 1
+2026-02-16 23:23:24.079 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:23:26.082 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:23:26.448 | INFO     | src.core.state_machine:transition:164 | 状态: pre_battle -> paused (暂停)
+2026-02-16 23:26:00.118 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:26:00.149 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:34:28.915 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:34:28.921 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:34:28.923 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:34:28.923 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:34:29.055 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:34:30.283 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:34:37.468 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:34:37.472 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:34:38.794 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:34:38.892 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:34:38.894 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:34:38.925 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:34:38.928 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:34:38.932 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:34:38.934 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:34:38.935 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:34:38.936 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:34:38.983 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:34:39.003 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:34:39.004 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:34:39.006 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:34:39.011 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 23:34:39.011 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 23:34:39.015 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:34:39.019 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:34:39.021 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:34:39.024 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:34:39.025 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:34:39.040 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:34:39.894 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=69x72
+2026-02-16 23:34:39.901 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:34:44.638 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色处于户外场景，周围有紫色植被和石质建筑，未进入副本战斗界面（无战斗HUD） | 目标达成: False | 操作数: 1
+2026-02-16 23:34:44.641 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:34:46.648 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:34:47.617 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:34:49.750 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 10.7s | 完成: 0/1
+2026-02-16 23:36:45.978 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:36:50.043 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:36:50.047 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:36:50.048 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:36:50.049 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:36:50.199 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:36:52.409 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:36:57.386 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:36:57.390 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:36:58.640 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:36:58.712 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:36:58.713 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:36:58.729 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:36:58.729 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:36:58.732 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:36:58.732 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:36:58.732 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:36:58.733 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:36:58.779 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:36:58.782 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:36:58.782 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:36:58.783 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:36:58.784 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (300, 176, 2261, 1352) [1961x1176]
+2026-02-16 23:36:58.784 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (300, 176, 2261, 1352)
+2026-02-16 23:36:58.786 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:36:58.789 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:36:58.794 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:36:58.805 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:36:58.808 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:36:58.811 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:36:59.642 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=66x81
+2026-02-16 23:36:59.649 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:37:09.625 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 角色处于户外非战斗场景，周围是开阔地形与建筑，无战斗相关UI | 目标达成: False | 操作数: 1
+2026-02-16 23:37:10.635 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:37:10.738 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:37:10.810 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:37:10.815 | INFO     | src.action.vlm_navigator:_call_vlm:261 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:37:25.683 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前处于鸣潮每日任务Agent工具的任务配置界面，右侧实时画面显示游戏内户外非战斗场景 | 目标达成: False | 操作数: 1
+2026-02-16 23:37:25.683 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:37:27.696 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:37:30.459 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:37:30.798 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 32.0s | 完成: 0/1
+2026-02-16 23:48:17.844 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:48:17.866 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:48:17.869 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:48:17.871 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:48:17.879 | WARNING  | __main__:run_gui:178 | PyQt6未安装，回退到CLI模式
+2026-02-16 23:48:18.088 | INFO     | __main__:run_cli:76 | CLI模式
+2026-02-16 23:49:24.332 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:49:29.562 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:49:29.566 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:49:29.566 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:49:29.567 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:49:29.682 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:49:30.911 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:49:36.198 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:49:36.199 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:49:37.316 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:49:37.415 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:49:37.416 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:49:37.467 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:49:37.468 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:49:37.471 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:49:37.472 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:49:37.473 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:49:37.473 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:49:37.513 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:49:37.515 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:49:37.515 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:49:37.516 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:49:37.516 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:49:37.566 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:49:37.567 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:49:37.572 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:49:37.575 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:49:37.576 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:49:37.577 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:49:37.577 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:49:37.577 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:49:38.356 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=66x81
+2026-02-16 23:49:38.358 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:49:45.765 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 游戏主界面，角色站在户外场景中，顶部右侧显示多个功能图标 | 目标达成: False | 操作数: 0
+2026-02-16 23:49:45.769 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:49:45.871 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:49:45.987 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:49:45.992 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:50:01.823 | ERROR    | src.action.vlm_navigator:_call_vlm:299 | [VLM] API调用失败: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=15)
+2026-02-16 23:50:01.824 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:50:01.929 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:50:02.031 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:50:02.037 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:50:08.546 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:50:10.423 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 鸣潮游戏主界面，顶部功能栏可见，需要点击战斗/副本入口图标 | 目标达成: False | 操作数: 1
+2026-02-16 23:50:11.270 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 2/9
+2026-02-16 23:50:11.372 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 33.8s | 完成: 0/1
+2026-02-16 23:51:18.222 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:51:18.236 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:51:18.238 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:51:18.260 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:51:18.262 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:51:18.262 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:51:18.269 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:51:18.287 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:51:18.288 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:51:18.297 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:51:18.313 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:51:18.425 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:51:18.428 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:51:18.429 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:51:18.431 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:51:18.456 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:51:18.678 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:51:18.678 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:51:18.687 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:51:18.698 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:51:18.699 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:51:18.702 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:51:18.703 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:51:18.703 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:51:18.874 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=66x81
+2026-02-16 23:51:18.885 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:51:26.488 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 游戏主界面，角色站在户外场景，顶部有功能图标栏，底部有技能栏和血条 | 目标达成: False | 操作数: 1
+2026-02-16 23:51:27.409 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:51:27.510 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:51:27.637 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:51:27.638 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:51:36.036 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 游戏主界面，角色站在户外探索场景，右上角有多个功能图标 | 目标达成: False | 操作数: 1
+2026-02-16 23:51:36.893 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 2/9
+2026-02-16 23:51:36.995 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=3 | name=3 | path=assets\pre_battle\3.png
+2026-02-16 23:51:37.118 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\3.png | 尺寸=1566x210
+2026-02-16 23:51:37.129 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\3.png
+2026-02-16 23:51:38.684 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:51:45.711 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前为副本选择界面，显示“荒萎旧殿”副本条目及右侧“前往”按钮 | 目标达成: False | 操作数: 0
+2026-02-16 23:51:45.714 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 3/9
+2026-02-16 23:51:45.816 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 27.1s | 完成: 0/1
+2026-02-16 23:54:39.742 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:54:42.813 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:54:42.816 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:54:42.817 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:54:42.817 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:54:42.911 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:54:44.193 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:54:46.963 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:54:46.967 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:54:48.218 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:54:48.347 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:54:48.348 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:54:48.371 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:54:48.373 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:54:48.379 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:54:48.379 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:54:48.380 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:54:48.381 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:54:48.434 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:54:48.445 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:54:48.449 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:54:48.458 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:54:48.467 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:54:48.578 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:54:48.580 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:54:48.585 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:54:48.591 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:54:48.592 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:54:48.594 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:54:48.594 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:54:48.595 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:54:49.557 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=288x378
+2026-02-16 23:54:49.561 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:55:00.709 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前处于游戏主菜单界面，显示玩家信息和各种功能入口 | 目标达成: False | 操作数: 1
+2026-02-16 23:55:01.579 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:55:01.681 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:55:01.797 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:55:01.801 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:55:08.363 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:55:09.937 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前画面显示《鸣潮》游戏主界面，叠加有“鸣潮·每日任务Agent”配置窗口，右侧可见“唤取”“飞讯”“成就”等功能按钮 | 目标达成: False | 操作数: 1
+2026-02-16 23:55:10.776 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 2/9
+2026-02-16 23:55:10.877 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 22.3s | 完成: 0/1
+2026-02-16 23:55:14.481 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:55:14.493 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:55:14.597 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:55:14.630 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:55:14.632 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:55:14.638 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:55:14.638 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:55:14.640 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:55:14.641 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:55:14.641 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen3.5-plus | 超时=15s | API=已配置
+2026-02-16 23:55:14.642 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:55:14.745 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:55:14.770 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:55:14.783 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:55:14.798 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:55:14.814 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:55:15.075 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:55:15.077 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:55:15.086 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:55:15.095 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:55:15.096 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:55:15.098 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:55:15.099 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:55:15.099 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:55:15.240 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=288x378
+2026-02-16 23:55:15.253 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:55:24.029 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 游戏主菜单界面，显示角色信息和各种功能按钮 | 目标达成: False | 操作数: 1
+2026-02-16 23:55:24.931 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:55:25.033 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:55:25.183 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:55:25.193 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:55:41.092 | ERROR    | src.action.vlm_navigator:_call_vlm:299 | [VLM] API调用失败: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Read timed out. (read timeout=15)
+2026-02-16 23:55:41.094 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: VLM调用失败
+2026-02-16 23:55:41.195 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:55:41.305 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:55:41.316 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:55:53.128 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:55:55.736 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0
+2026-02-16 23:56:38.144 | INFO     | src.logger_setup:setup_logger:63 | 日志系统已初始化 | 级别=INFO | 目录=E:\GUI_agent\vlm_agent\logs
+2026-02-16 23:56:38.152 | INFO     | __main__:main:62 | ==================================================
+2026-02-16 23:56:38.152 | INFO     | __main__:main:63 | 鸣潮每日任务Agent v0.3.0 启动
+2026-02-16 23:56:38.153 | INFO     | __main__:main:64 | ==================================================
+2026-02-16 23:56:38.327 | INFO     | __main__:run_gui:166 | GUI模式
+2026-02-16 23:56:40.462 | INFO     | src.gui.main_window:__init__:54 | 主窗口初始化完成
+2026-02-16 23:56:47.730 | INFO     | src.core.state_machine:__init__:117 | 状态机已初始化
+2026-02-16 23:56:47.733 | INFO     | src.core.task_scheduler:initialize:57 | === 初始化任务调度器 ===
+2026-02-16 23:56:49.007 | INFO     | src.vision.screen_capture:_init_backend:56 | 屏幕截取后端: dxcam (目标 30fps)
+2026-02-16 23:56:49.157 | INFO     | src.vision.template_matcher:_preload_templates:76 | 已预加载 9 个模板图片
+2026-02-16 23:56:49.158 | INFO     | src.core.task_scheduler:_init_vision:111 | 视觉管道初始化完成
+2026-02-16 23:56:49.187 | INFO     | src.action.game_controller:__init__:141 | GameController 已初始化 | 屏幕: 2560x1600 | 人类化延迟: True
+2026-02-16 23:56:49.191 | INFO     | src.core.task_scheduler:_init_controller:132 | 游戏控制器初始化完成
+2026-02-16 23:56:49.196 | INFO     | src.action.combat_engine:__init__:54 | 战斗引擎已初始化 (fixed模式)
+2026-02-16 23:56:49.197 | INFO     | src.core.task_scheduler:_init_combat_engine:151 | 战斗引擎初始化完成
+2026-02-16 23:56:49.197 | INFO     | src.action.vlm_navigator:__init__:61 | VLM导航器初始化 | 模型=qwen-vl-max | 超时=15s | API=已配置
+2026-02-16 23:56:49.197 | INFO     | src.core.task_scheduler:_init_vlm_navigator:171 | VLM导航器初始化完成
+2026-02-16 23:56:49.258 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 9 个点击步骤 (目录: pre_battle)
+2026-02-16 23:56:49.261 | INFO     | src.action.click_sequence:_load_steps:92 | 已加载 0 个点击步骤 (目录: post_battle)
+2026-02-16 23:56:49.262 | INFO     | src.core.task_scheduler:_init_click_sequences:194 | 点击序列初始化完成 | 战前: 9步 | 战后: 0步
+2026-02-16 23:56:49.266 | INFO     | src.core.task_scheduler:initialize:93 | === 任务调度器初始化完成 ===
+2026-02-16 23:56:49.275 | WARNING  | src.vision.screen_capture:find_game_window:101 | 找到窗口 '鸣潮' 但尺寸过小 (237x39)，尝试寻找其他窗口...
+2026-02-16 23:56:49.392 | INFO     | src.vision.screen_capture:find_game_window:123 | 游戏窗口已定位: (0, 0, 2560, 1600) [2560x1600]
+2026-02-16 23:56:49.394 | INFO     | src.core.task_scheduler:_locate_game_window:249 | 已锁定游戏窗口截图区域: (0, 0, 2560, 1600)
+2026-02-16 23:56:49.401 | INFO     | src.core.state_machine:start:198 | 任务启动 | 连招=default | 循环=1 | 战前=vlm | 战后=vlm
+2026-02-16 23:56:49.403 | INFO     | src.core.state_machine:transition:164 | 状态: idle -> pre_battle (任务启动)
+2026-02-16 23:56:49.403 | INFO     | src.tasks.dungeon_task:on_enter:66 | [战斗前] 模式: vlm
+2026-02-16 23:56:49.405 | INFO     | src.tasks.dungeon_task:on_enter:120 | [战斗前] VLM参考小图: 9 张
+2026-02-16 23:56:49.405 | INFO     | src.core.state_machine:run_blocking:259 | 进入阻塞运行
+2026-02-16 23:56:49.406 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:56:50.858 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=288x378
+2026-02-16 23:56:50.866 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:56:55.254 | WARNING  | src.action.vlm_navigator:_parse_response:336 | [VLM] 无法解析响应: {
+  "scene_description": "当前处于游戏主界面，显示角色信息和多个功能图标，包括索拉指南、编队、活动等。",
+  "is_target_reached": false,
+  "target_matched": true,
+  "actions": [
+    {"type": "click", "x": 708, "568", "reason": "点击索拉指南图标"}
+  ]
+}
+2026-02-16 23:56:55.259 | WARNING  | src.tasks.dungeon_task:_tick_vlm:196 | [战斗前] VLM错误: 解析失败
+2026-02-16 23:56:55.368 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=1 | name=1 | path=assets\pre_battle\1.png
+2026-02-16 23:56:55.492 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\1.png | 尺寸=288x378
+2026-02-16 23:56:55.503 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\1.png
+2026-02-16 23:57:01.210 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前处于游戏主菜单界面，显示角色信息和多个功能图标 | 目标达成: False | 操作数: 1
+2026-02-16 23:57:02.074 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 1/9
+2026-02-16 23:57:02.176 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=2 | name=2 | path=assets\pre_battle\2.png
+2026-02-16 23:57:02.308 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\2.png | 尺寸=126x126
+2026-02-16 23:57:02.316 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\2.png
+2026-02-16 23:57:06.825 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为游戏《鸣潮》的自动化任务配置窗口，显示任务设置和运行日志，右上角有多个功能图标。 | 目标达成: False | 操作数: 1
+2026-02-16 23:57:07.637 | INFO     | src.tasks.dungeon_task:_tick_vlm:206 | [战斗前] 参考小图推进: 2/9
+2026-02-16 23:57:07.741 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=3 | name=3 | path=assets\pre_battle\3.png
+2026-02-16 23:57:07.866 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\3.png | 尺寸=1566x210
+2026-02-16 23:57:07.873 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\3.png
+2026-02-16 23:57:11.674 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为《鸣潮》自动化任务配置窗口，显示任务参数和运行日志，未进入战斗场景。 | 目标达成: False | 操作数: 1
+2026-02-16 23:57:11.675 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:57:13.681 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:57:16.783 | INFO     | src.tasks.dungeon_task:_tick_vlm:175 | [战斗前] 当前目标小图: step=3 | name=3 | path=assets\pre_battle\3.png
+2026-02-16 23:57:16.855 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:57:16.900 | INFO     | src.action.vlm_navigator:_call_vlm:205 | [VLM输入] 小图已读取: assets\pre_battle\3.png | 尺寸=1566x210
+2026-02-16 23:57:16.907 | INFO     | src.action.vlm_navigator:_call_vlm:265 | [VLM输入] 已附带目标小图上传: assets\pre_battle\3.png
+2026-02-16 23:57:21.390 | INFO     | src.action.vlm_navigator:tick:154 | [VLM导航] 场景: 当前界面为任务配置窗口，弹出确认停止对话框，显示正在运行的自动化任务。 | 目标达成: False | 操作数: 1
+2026-02-16 23:57:21.390 | INFO     | src.action.vlm_navigator:tick:173 | [VLM导航] 未确认命中当前小图，跳过本轮click动作
+2026-02-16 23:57:23.397 | INFO     | src.tasks.dungeon_task:_tick_vlm:210 | [战斗前] 当前大图未匹配到目标小图，3.0s后重试上传
+2026-02-16 23:57:24.460 | INFO     | src.core.state_machine:stop:207 | 任务停止: 用户停止
+2026-02-16 23:57:26.499 | INFO     | src.core.state_machine:run_blocking:262 | 任务结束 | 耗时: 37.1s | 完成: 0/1
+2026-02-16 23:59:23.020 | INFO     | __main__:run_gui:174 | GUI退出，exit_code=0

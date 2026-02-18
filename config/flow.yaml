@@ -1,0 +1,74 @@
+# ========================================
+# 鸣潮 - 任务流程配置
+# ========================================
+#
+# 核心三阶段:
+#   1. pre_battle  - 战斗前的界面导航（template点击序列 or VLM智能导航）
+#   2. combat      - 战斗阶段（fixed连招）
+#   3. post_battle - 战斗后的奖励领取（template点击序列 or VLM智能导航）
+#
+# pre_battle / post_battle 的图标截图放在 assets/ 对应文件夹中，
+# 文件按序号命名（如 01_xxx.png, 02_xxx.png），Agent按字母序依次匹配并点击。
+
+# --- 战斗前：点击序列配置 ---
+pre_battle:
+  template_dir: "assets/pre_battle"     # 截图文件夹路径
+  confidence: 0.85                       # 模板匹配置信度
+  match_timeout: 20                      # 每个模板等待出现的超时（秒）
+  click_delay: 1.5                       # 点击后等待UI响应（秒）
+  retry_on_fail: true                    # 某步匹配失败时是否重试
+  max_retries: 3                         # 单步最大重试次数
+  vlm_skill:
+    click_with_alt: true                 # VLM点击是否按住ALT（W前进除外）
+    forward_key: "w"                    # 前进按键
+    # 前进动作配置（字典格式：步骤编号 -> 按住时长ms）
+    # 到达对应步骤前会先按W前进，不同步骤可配置不同时长
+    forward_actions:
+      5: 3000   # 步骤5：前进1500ms（考虑加载时间）
+      8: 1150    # 步骤8：前进500ms
+    # 需要等待加载结束后再按W的步骤列表
+    # 这些步骤会先由VLM判断是否还在加载中，加载结束后才执行W动作
+    wait_for_loading_steps:
+      - 5   # 步骤4->5 经过传送，有加载
+      - 8   # 步骤7->8 进入副本，有加载
+    loading_check_interval_sec: 1.5  # 加载检测轮询间隔（秒）
+    loading_check_timeout_sec: 60    # 最长等加载时间（秒），超时后强制按W
+    no_target_retry_wait_sec: 3          # 未匹配到当前小图时，等待后再发下一次请求
+
+# --- 战斗阶段 ---
+combat:
+  # 战斗结束检测：通过模板匹配判断战斗是否结束
+  # 把战斗结算画面的截图放入此目录，检测到任一张即认为战斗结束
+  end_templates_dir: "assets/combat_end"
+  end_check_interval: 0.75               # 模板检测间隔（秒）
+  end_confidence: 0.80                   # 结束判定置信度
+  max_duration: 300                      # 最大战斗时长（秒），超时强制结束
+  vlm_end_check_interval: 5.0           # VLM战斗结束检测间隔（秒，远大于模板检测频率）
+
+# --- 战斗后：奖励领取点击序列 ---
+post_battle:
+  template_dir: "assets/post_battle"
+  confidence: 0.85
+  match_timeout: 15
+  click_delay: 1.5
+  retry_on_fail: true
+  max_retries: 3
+  vlm_skill:
+    no_target_retry_wait_sec: 2          # 未匹配到当前小图时，等待后再发下一次请求
+    forward_key: "w"                    # 前进按键
+    # 走到目标出现为止的配置：每次按W N ms，然后模板匹配检测下一张小图是否已出现
+    # 格式：当前目标索引 -> 每次W时长ms（达到上限后登录超时强制继续）
+    walk_to_target:
+      1: 300    # 1.png匹配后，每次W 300ms 检测2.png是否出现
+    walk_to_target_timeout_sec: 30       # 走路最大等待时间（秒）
+    walk_to_target_confidence: 0.65       # 目标检测置信度（适当放宽，提升召回率）
+    # 小图匹配成功后、进入下一步前的额外等待时间（秒）
+    # 格式：当前目标索引 -> 等待秒数（用于点击后需要等游戏界面渲染的情况）
+    step_post_delay:
+      2: 1.5   # 点击“双倍领取”后，等待1.5s让结算界面完全展示
+    # 领奖流程中的固定时长W前进配置（如有需要）
+    forward_actions: {}
+    # 需要等待加载结束后再按W的步骤列表
+    wait_for_loading_steps: []
+    loading_check_interval_sec: 1.5
+    loading_check_timeout_sec: 30

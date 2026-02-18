@@ -1,0 +1,45 @@
+Windows fatal exception: access violation
+
+Thread 0x00003b78 (most recent call first):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_simple_sinks.py", line 16 in write
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_handler.py", line 206 in emit
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_logger.py", line 2066 in _log
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_logger.py", line 2078 in info
+  File "E:\GUI_agent\vlm_agent\src\core\task_scheduler.py", line 151 in _init_combat_engine
+  File "E:\GUI_agent\vlm_agent\src\core\task_scheduler.py", line 66 in initialize
+  File "E:\GUI_agent\vlm_agent\src\core\task_scheduler.py", line 214 in run_task
+  File "E:\GUI_agent\vlm_agent\src\gui\main_window.py", line 425 in _run_task
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 982 in run
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00000f84 (most recent call first):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\multiprocessing\connection.py", line 321 in _recv_bytes
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\multiprocessing\connection.py", line 216 in recv_bytes
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\multiprocessing\queues.py", line 365 in get
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_handler.py", line 300 in _queued_writer
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 982 in run
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1002 in _bootstrap
+
+Thread 0x00003020 (most recent call first):
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_file_sink.py", line 206 in write
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_handler.py", line 315 in _queued_writer
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 982 in run
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1045 in _bootstrap_inner
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\threading.py", line 1002 in _bootstrap
+
+Current thread 0x0000149c (most recent call first):
+  File "E:\GUI_agent\vlm_agent\main.py", line 164 in run_gui
+  File "E:\GUI_agent\vlm_agent\main.py", line 69 in main
+  File "E:\GUI_agent\vlm_agent\main.py", line 185 in <module>
+Windows fatal exception: access violation
+
+Thread 0x00007140 (most recent call first):
+  File "E:\GUI_agent\vlm_agent\src\gui\log_panel.py", line 143 in append_log
+  File "E:\GUI_agent\vlm_agent\src\gui\log_panel.py", line 110 in _loguru_sink
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_simple_sinks.py", line 123 in write
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_handler.py", line 206 in emit
+  File "C:\Users\16532\anaconda3\envs\vlm\Lib\site-packages\loguru\_logger.py", line 2066 in _log
+  File Windows fatal exception: access violation
+
